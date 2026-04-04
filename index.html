@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+
+<head>
+  <!-- ─── SEO & Meta ─── -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Mohammed Tabibi — Élève Ingénieur en Informatique, spécialisé en Backend, Architecture Logicielle et APIs. Découvrez mes projets et compétences." />
+  <meta name="keywords"
+    content="Mohammed Tabibi, portfolio, ingénieur informatique, backend, API REST, architecture logicielle, Angular, ASP.NET, Java, Python" />
+  <meta name="author" content="Mohammed Tabibi" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- ─── Open Graph ─── -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mohammed Tabibi — Portfolio" />
+  <meta property="og:description"
+    content="Élève Ingénieur passionné par le Backend, les APIs et l'architecture logicielle scalable." />
+  <meta property="og:url" content="https://mohammedtabibi.netlify.app" />
+  <meta property="og:image" content="assets/images/avatar.png" />
+
+  <!-- ─── Twitter Card ─── -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mohammed Tabibi — Portfolio" />
+  <meta name="twitter:description"
+    content="Élève Ingénieur passionné par le Backend, les APIs et l'architecture logicielle scalable." />
+
+  <title>Mohammed Tabibi — Portfolio</title>
+
+  <!-- ─── Favicon ─── -->
+  <link rel="icon" type="image/png" href="assets/images/avatar.png" />
+
+  <!-- ─── Google Fonts (preconnect for perf) ─── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- ─── Styles ─── -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- ─── Netlify Identity (optional) ─── -->
+  <!-- <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script> -->
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="container">
+      <div class="nav-inner">
+
+        <!-- Logo -->
+        <a href="#hero" class="nav-logo" aria-label="Mohammed Tabibi - Accueil">
+          Mohammed Tabibi
+        </a>
+
+        <!-- Desktop Links -->
+        <ul class="nav-links" role="list">
+          <li><a href="#about" data-i18n="nav.about">À propos</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projets</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Compétences</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <!-- Actions -->
+        <div class="nav-actions">
+          <a href="assets/Mohammed_Tabibi_CV.pdf" download="Mohammed_Tabibi_CV.pdf" id="cv-download-btn"
+            class="btn btn-primary btn-ghost nav-btn-cv" aria-label="Télécharger le CV de Mohammed Tabibi">
+            <span data-i18n="nav.cv">📄 Télécharger CV</span>
+          </a>
+
+          <!-- Theme toggle -->
+          <button id="theme-toggle" class="icon-btn" aria-label="Basculer mode sombre/clair" title="Basculer le thème">
+            🌙
+          </button>
+
+          <!-- Lang toggle -->
+          <button id="lang-toggle" class="icon-btn" aria-label="Changer la langue" title="Switch language">
+            <span class="lang-badge">EN</span>
+          </button>
+
+          <!-- Hamburger -->
+          <button id="hamburger" class="hamburger" aria-label="Menu mobile" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu" role="menu">
+      <a href="#about" role="menuitem" data-i18n="nav.about">À propos</a>
+      <a href="#projects" role="menuitem" data-i18n="nav.projects">Projets</a>
+      <a href="#skills" role="menuitem" data-i18n="nav.skills">Compétences</a>
+      <a href="#contact" role="menuitem" data-i18n="nav.contact">Contact</a>
+      <div style="padding: 0.75rem 2rem;">
+        <a href="assets/Mohammed_Tabibi_CV.pdf" download="Mohammed_Tabibi_CV.pdf" class="btn btn-primary"
+          style="width:100%; justify-content:center;" data-i18n="nav.cv">
+          📄 Télécharger CV
+        </a>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════ -->
+  <section id="hero" aria-label="Section principale">
+
+    <!-- Particle canvas -->
+    <canvas id="particles" aria-hidden="true"
+      style="position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0.5;"></canvas>
+
+    <!-- Background orbs -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- Text Content -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">🎓 Élève Ingénieur Informatique</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.title1">Building Digital Solutions</span><br />
+            <span class="highlight" data-i18n="hero.title2">with Technical Depth</span>
+          </h1>
+
+          <!-- Typed effect -->
+          <p class="hero-subtitle" style="margin-bottom:0.75rem; color: var(--clr-secondary); font-weight:600;">
+            <span id="typed-role" aria-live="polite"></span><span class="typed-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Passionné par le Backend, les APIs et l'architecture logicielle scalable. Transformons vos idées en
+            solutions durables.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" id="hero-cta-projects">
+              <span>→</span>
+              <span data-i18n="hero.cta1">Voir mes projets</span>
+            </a>
+            <a href="#contact" class="btn btn-outline" id="hero-cta-contact">
+              <span>✉</span>
+              <span data-i18n="hero.cta2">Me contacter</span>
+            </a>
+          </div>
+
+          <!-- Stats -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number counter" data-target="2" data-suffix="+">2+</span>
+              <span class="stat-label" data-i18n="hero.stat1">Projets</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number counter" data-target="10" data-suffix="+">10+</span>
+              <span class="stat-label" data-i18n="hero.stat2">Technologies</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" style="font-size:1.4rem;">✅</span>
+              <span class="stat-label" data-i18n="hero.stat3">Disponible</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual -->
+        <div class="hero-visual">
+          <div class="hero-avatar-container">
+            <div class="hero-avatar-ring" aria-hidden="true"></div>
+            <div class="hero-avatar-ring-inner" aria-hidden="true"></div>
+            <img src="assets/images/avatar.png" alt="Mohammed Tabibi — Portrait" class="hero-avatar-img" width="400"
+              height="400" loading="eager" />
+
+            <!-- Floating tech badges -->
+            <div class="tech-floating-badge badge-java" aria-hidden="true">
+              <span class="tb-icon">☕</span> Java
+            </div>
+            <div class="tech-floating-badge badge-api" aria-hidden="true">
+              <span class="tb-icon">🔌</span> REST API
+            </div>
+            <div class="tech-floating-badge badge-arch" aria-hidden="true">
+              <span class="tb-icon">🏗️</span> Architecture
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <span class="arrow">↓</span>
+    </div>
+
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════════ -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container">
+
+      <h2 id="about-heading" class="section-title reveal">
+        <span data-i18n="about.title">À Propos</span>
+      </h2>
+      <div class="section-separator reveal"></div>
+      <p class="section-subtitle reveal" data-i18n="about.subtitle">Mon parcours &amp; ma vision</p>
+
+      <div class="about-grid">
+
+        <!-- Card -->
+        <div class="about-card reveal-left">
+          <img src="assets/images/avatar.png" alt="Mohammed Tabibi" class="about-avatar" width="120" height="120"
+            loading="lazy" />
+          <h3 class="about-name">Mohammed Tabibi</h3>
+          <p class="about-role" data-i18n="about.role">Élève Ingénieur en Informatique</p>
+
+          <ul class="about-info-list" role="list">
+            <li class="about-info-item">
+              <span class="icon" aria-hidden="true">📧</span>
+              <a href="mailto:mohammedtabibi2002@gmail.com">mohammedtabibi2002@gmail.com</a>
+            </li>
+            <li class="about-info-item">
+              <span class="icon" aria-hidden="true">🐙</span>
+              <a href="https://github.com/Mohammed-Tabibi" target="_blank" rel="noopener noreferrer">Mohammed-Tabibi</a>
+            </li>
+            <li class="about-info-item">
+              <span class="icon" aria-hidden="true">💼</span>
+              <a href="https://www.linkedin.com/in/mohammed-tabibi-b2a6632a0" target="_blank"
+                rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li class="about-info-item">
+              <span class="icon" aria-hidden="true">🌐</span>
+              <a href="https://solo.to/mohammedtabibi" target="_blank"
+                rel="noopener noreferrer">solo.to/mohammedtabibi</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Text -->
+        <div class="about-text reveal-right">
+          <p data-i18n="about.p1">
+            Je suis élève ingénieur en informatique, passionné par la conception et le développement de solutions
+            digitales de bout en bout, capables de répondre à des problématiques réelles.
+          </p>
+          <p data-i18n="about.p2">
+            Je développe mes compétences avec un intérêt particulier pour les systèmes backend, l'architecture
+            logicielle, les APIs et les applications web modernes.
+          </p>
+          <p data-i18n="about.p3">
+            Je m'intéresse à la qualité des systèmes : scalabilité, maintenabilité, performance et expérience
+            utilisateur.
+          </p>
+          <p data-i18n="about.p4">
+            Mon objectif est de transformer des idées en solutions concrètes et performantes.
+          </p>
+
+          <!-- Highlights Grid -->
+          <div class="about-highlights">
+            <div class="highlight-item delay-1">
+              <span class="highlight-icon" aria-hidden="true">⚙️</span>
+              <span class="highlight-label" data-i18n="about.h1.label">Backend</span>
+              <span class="highlight-desc" data-i18n="about.h1.desc">Java, Python, ASP.NET</span>
+            </div>
+            <div class="highlight-item delay-2">
+              <span class="highlight-icon" aria-hidden="true">🏗️</span>
+              <span class="highlight-label" data-i18n="about.h2.label">Architecture</span>
+              <span class="highlight-desc" data-i18n="about.h2.desc">APIs, SOLID, MVC</span>
+            </div>
+            <div class="highlight-item delay-3">
+              <span class="highlight-icon" aria-hidden="true">🖥️</span>
+              <span class="highlight-label" data-i18n="about.h3.label">Frontend</span>
+              <span class="highlight-desc" data-i18n="about.h3.desc">HTML/CSS/JS</span>
+            </div>
+            <div class="highlight-item delay-4">
+              <span class="highlight-icon" aria-hidden="true">🔄</span>
+              <span class="highlight-label" data-i18n="about.h4.label">Agile</span>
+              <span class="highlight-desc" data-i18n="about.h4.desc">Git, GitHub</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════════ -->
+  <section id="skills" aria-labelledby="skills-heading">
+    <div class="container">
+
+      <h2 id="skills-heading" class="section-title reveal">
+        <span data-i18n="skills.title">Compétences</span>
+      </h2>
+      <div class="section-separator reveal"></div>
+      <p class="section-subtitle reveal" data-i18n="skills.subtitle">Technologies &amp; outils maîtrisés</p>
+
+      <div class="skills-categories">
+
+        <!-- Humaines -->
+        <div class="skill-category reveal delay-1">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" aria-hidden="true">🤝</div>
+            <h3 class="skill-cat-title" data-i18n="skills.cat.human">Compétences Humaines</h3>
+          </div>
+          <div class="skill-tags" role="list">
+            <span class="skill-tag" role="listitem">⏱️ Gestion du temps</span>
+            <span class="skill-tag" role="listitem">🛡️ Sens des responsabilités</span>
+            <span class="skill-tag" role="listitem">👥 Esprit d’équipe</span>
+          </div>
+        </div>
+
+        <!-- Bureautiques -->
+        <div class="skill-category reveal delay-2">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" aria-hidden="true">📊</div>
+            <h3 class="skill-cat-title" data-i18n="skills.cat.office">Bureautique</h3>
+          </div>
+          <div class="skill-tags" role="list">
+            <span class="skill-tag" role="listitem">📝 Microsoft Word</span>
+            <span class="skill-tag" role="listitem">📉 Microsoft Excel</span>
+            <span class="skill-tag" role="listitem">🖥️ Microsoft PowerPoint</span>
+          </div>
+        </div>
+
+        <!-- Langages -->
+        <div class="skill-category reveal delay-3">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" aria-hidden="true">💻</div>
+            <h3 class="skill-cat-title" data-i18n="skills.cat.lang">Langages</h3>
+          </div>
+          <div class="skill-tags" role="list">
+            <span class="skill-tag" role="listitem">C</span>
+            <span class="skill-tag" role="listitem">☕ Java</span>
+            <span class="skill-tag" role="listitem">C++</span>
+            <span class="skill-tag" role="listitem">⚡ JavaScript</span>
+            <span class="skill-tag" role="listitem">🐘 PHP</span>
+          </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="skill-category reveal delay-4">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" aria-hidden="true">⚙️</div>
+            <h3 class="skill-cat-title" data-i18n="skills.cat.fw">Frameworks / Technologies</h3>
+          </div>
+          <div class="skill-tags" role="list">
+            <span class="skill-tag" role="listitem">ASP.NET Core MVC</span>
+            <span class="skill-tag" role="listitem">ASP.NET Core Web API</span>
+            <span class="skill-tag" role="listitem">🎵 Symfony</span>
+          </div>
+        </div>
+
+        <!-- Architecture & Concepts -->
+        <div class="skill-category reveal delay-1">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" aria-hidden="true">🏗️</div>
+            <h3 class="skill-cat-title" data-i18n="skills.cat.arch">Architecture &amp; Concepts</h3>
+          </div>
+          <div class="skill-tags" role="list">
+            <span class="skill-tag" role="listitem">MVC</span>
+            <span class="skill-tag" role="listitem">SOLID</span>
+          </div>
+        </div>
+
+        <!-- DB -->
+        <div class="skill-category reveal delay-2">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" aria-hidden="true">🗄️</div>
+            <h3 class="skill-cat-title" data-i18n="skills.cat.db">Bases de données</h3>
+          </div>
+          <div class="skill-tags" role="list">
+            <span class="skill-tag" role="listitem">🐬 MySQL</span>
+            <span class="skill-tag" role="listitem">SQL Server</span>
+          </div>
+        </div>
+
+        <!-- Modélisation -->
+        <div class="skill-category reveal delay-3">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" aria-hidden="true">📐</div>
+            <h3 class="skill-cat-title" data-i18n="skills.cat.model">Modélisation</h3>
+          </div>
+          <div class="skill-tags" role="list">
+            <span class="skill-tag" role="listitem">UML</span>
+            <span class="skill-tag" role="listitem">Merise</span>
+          </div>
+        </div>
+
+        <!-- DevOps & Outils -->
+        <div class="skill-category reveal delay-4">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" aria-hidden="true">🛠️</div>
+            <h3 class="skill-cat-title" data-i18n="skills.cat.tools">DevOps &amp; Outils</h3>
+          </div>
+          <div class="skill-tags" role="list">
+            <span class="skill-tag" role="listitem">🐙 Git</span>
+            <span class="skill-tag" role="listitem">🌐 GitHub</span>
+            <span class="skill-tag" role="listitem">🦊 GitLab</span>
+            <span class="skill-tag" role="listitem">🪶 Maven</span>
+            <span class="skill-tag" role="listitem">✅ Junit</span>
+            <span class="skill-tag" role="listitem">🐳 Docker</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════════════ -->
+  <section id="projects" aria-labelledby="projects-heading">
+    <div class="container">
+
+      <h2 id="projects-heading" class="section-title reveal">
+        <span data-i18n="projects.title">Projets</span>
+      </h2>
+      <div class="section-separator reveal"></div>
+      <p class="section-subtitle reveal" data-i18n="projects.subtitle">Solutions développées avec passion</p>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card reveal delay-1" aria-label="Projet 1">
+          <div class="project-thumb">
+            <div class="project-thumb-bg proj-bg-1" aria-hidden="true">
+              🚛
+            </div>
+            <span class="project-badge" data-i18n="proj1.badge">Web App</span>
+          </div>
+          <div class="project-content">
+            <p class="project-number" data-i18n="proj1.num">Projet 01</p>
+            <h3 class="project-title" data-i18n="proj1.title">
+              Système de Gestion de Transport de Marchandises
+            </h3>
+            <p class="project-desc" data-i18n="proj1.desc">
+              Application web complète de gestion logistique permettant le suivi en temps réel des livraisons et la
+              coordination de la chaîne d'approvisionnement.
+            </p>
+            <ul class="project-features" role="list">
+              <li class="project-feature" data-i18n="proj1.f1">Gestion logistique complète</li>
+              <li class="project-feature" data-i18n="proj1.f2">Suivi des livraisons en temps réel</li>
+              <li class="project-feature" data-i18n="proj1.f3">Interface d'administration intuitive</li>
+            </ul>
+            <div class="project-tech" role="list" aria-label="Technologies utilisées">
+              <span class="project-tech-tag" role="listitem">HTML</span>
+              <span class="project-tech-tag" role="listitem">CSS</span>
+              <span class="project-tech-tag" role="listitem">JavaScript</span>
+              <span class="project-tech-tag" role="listitem">PHP</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal delay-2" aria-label="Projet 2">
+          <div class="project-thumb">
+            <div class="project-thumb-bg proj-bg-2" aria-hidden="true">
+              🚌
+            </div>
+            <span class="project-badge" data-i18n="proj2.badge">Full Stack</span>
+          </div>
+          <div class="project-content">
+            <p class="project-number" data-i18n="proj2.num">Projet 02</p>
+            <h3 class="project-title" data-i18n="proj2.title">
+              Système Intelligent de Transport Scolaire
+            </h3>
+            <p class="project-desc" data-i18n="proj2.desc">
+              Plateforme intelligente de suivi des transports scolaires avec architecture microservices scalable,
+              notifications en temps réel et APIs REST robustes.
+            </p>
+            <ul class="project-features" role="list">
+              <li class="project-feature" data-i18n="proj2.f1">Suivi en temps réel</li>
+              <li class="project-feature" data-i18n="proj2.f2">Architecture scalable</li>
+              <li class="project-feature" data-i18n="proj2.f3">APIs REST robustes</li>
+            </ul>
+            <div class="project-tech" role="list" aria-label="Technologies utilisées">
+              <span class="project-tech-tag" role="listitem">Angular</span>
+              <span class="project-tech-tag" role="listitem">ASP.NET Core</span>
+              <span class="project-tech-tag" role="listitem">APIs REST</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════════ -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+
+      <h2 id="contact-heading" class="section-title reveal">
+        <span data-i18n="contact.title">Contact</span>
+      </h2>
+      <div class="section-separator reveal"></div>
+      <p class="section-subtitle reveal" data-i18n="contact.subtitle">Travaillons ensemble</p>
+
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info reveal-left">
+          <h3 data-i18n="contact.h3">Restons en contact</h3>
+          <p data-i18n="contact.p">
+            Disponible pour des opportunités de stage, des collaborations ou simplement pour échanger sur la tech.
+            N'hésitez pas à me contacter !
+          </p>
+
+          <div class="contact-links">
+
+            <a href="mailto:mohammedtabibi2002@gmail.com" class="contact-link" id="contact-email-link"
+              aria-label="Envoyer un email à Mohammed Tabibi">
+              <div class="contact-link-icon" aria-hidden="true">📧</div>
+              <div class="contact-link-info">
+                <div class="contact-link-label">Email</div>
+                <div class="contact-link-value">mohammedtabibi2002@gmail.com</div>
+              </div>
+              <span class="contact-link-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="https://github.com/Mohammed-Tabibi" target="_blank" rel="noopener noreferrer" class="contact-link"
+              id="contact-github-link" aria-label="Profil GitHub de Mohammed Tabibi">
+              <div class="contact-link-icon" aria-hidden="true">🐙</div>
+              <div class="contact-link-info">
+                <div class="contact-link-label">GitHub</div>
+                <div class="contact-link-value">Mohammed-Tabibi</div>
+              </div>
+              <span class="contact-link-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/mohammed-tabibi-b2a6632a0" target="_blank" rel="noopener noreferrer"
+              class="contact-link" id="contact-linkedin-link" aria-label="Profil LinkedIn de Mohammed Tabibi">
+              <div class="contact-link-icon" aria-hidden="true">💼</div>
+              <div class="contact-link-info">
+                <div class="contact-link-label">LinkedIn</div>
+                <div class="contact-link-value">mohammed-tabibi</div>
+              </div>
+              <span class="contact-link-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="https://solo.to/mohammedtabibi" target="_blank" rel="noopener noreferrer" class="contact-link"
+              id="contact-solo-link" aria-label="Lien Solo.to de Mohammed Tabibi">
+              <div class="contact-link-icon" aria-hidden="true">🌐</div>
+              <div class="contact-link-info">
+                <div class="contact-link-label">Solo.to</div>
+                <div class="contact-link-value">solo.to/mohammedtabibi</div>
+              </div>
+              <span class="contact-link-arrow" aria-hidden="true">→</span>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-wrapper reveal-right">
+          <h3 class="form-title" data-i18n="contact.form.title">Envoyer un message</h3>
+
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name" class="form-label" data-i18n="contact.name">Votre nom</label>
+                <input type="text" id="form-name" name="name" class="form-input" placeholder="Mohammed Tabibi" required
+                  aria-required="true" />
+              </div>
+              <div class="form-group">
+                <label for="form-email" class="form-label" data-i18n="contact.email">Votre email</label>
+                <input type="email" id="form-email" name="email" class="form-input" placeholder="contact@example.com"
+                  required aria-required="true" />
+              </div>
+            </div>
+            <div class="form-group full-width">
+              <label for="form-message" class="form-label" data-i18n="contact.message">Votre message</label>
+              <textarea id="form-message" name="message" class="form-textarea"
+                placeholder="Bonjour Mohammed, je souhaitais vous contacter au sujet..." required
+                aria-required="true"></textarea>
+            </div>
+
+            <button type="submit" id="contact-submit-btn" class="btn btn-primary form-submit">
+              <span>✉</span>
+              <span data-i18n="contact.send">Envoyer le message</span>
+            </button>
+          </form>
+
+          <div class="form-success" role="status" aria-live="polite">
+            <p data-i18n="contact.success">
+              ✅ Message envoyé ! Je vous répondrai dès que possible.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+
+        <div class="footer-logo" aria-label="Mohammed Tabibi">Mohammed Tabibi</div>
+
+        <nav class="footer-nav" aria-label="Navigation bas de page">
+          <a href="#about" data-i18n="nav.about">À propos</a>
+          <a href="#projects" data-i18n="nav.projects">Projets</a>
+          <a href="#skills" data-i18n="nav.skills">Compétences</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials" role="list" aria-label="Réseaux sociaux">
+          <a href="https://github.com/Mohammed-Tabibi" target="_blank" rel="noopener noreferrer" class="social-btn"
+            role="listitem" aria-label="GitHub">
+            🐙
+          </a>
+          <a href="https://www.linkedin.com/in/mohammed-tabibi-b2a6632a0" target="_blank" rel="noopener noreferrer"
+            class="social-btn" role="listitem" aria-label="LinkedIn">
+            💼
+          </a>
+          <a href="https://solo.to/mohammedtabibi" target="_blank" rel="noopener noreferrer" class="social-btn"
+            role="listitem" aria-label="Solo.to">
+            🌐
+          </a>
+          <a href="mailto:mohammedtabibi2002@gmail.com" class="social-btn" role="listitem" aria-label="Email">
+            📧
+          </a>
+        </div>
+
+        <div class="footer-divider" role="separator"></div>
+
+        <p class="footer-copy">
+          © 2026 <strong>Mohammed Tabibi</strong>
+        </p>
+
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ─── Typed cursor blink ─── -->
+  <style>
+    .typed-cursor {
+      display: inline-block;
+      animation: blink 1s step-end infinite;
+      color: var(--clr-secondary);
+      font-weight: 300;
+    }
+
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0;
+      }
+    }
+  </style>
+
+  <!-- ─── Scripts ─── -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
