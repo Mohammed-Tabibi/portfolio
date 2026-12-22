@@ -1,693 +1,141 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="light">
-
+<html lang="fr">
 <head>
-  <!-- ─── SEO & Meta ─── -->
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Mohammed Tabibi — Élève Ingénieur en Informatique, spécialisé en Backend, Architecture Logicielle et APIs. Découvrez mes projets et compétences." />
-  <meta name="keywords"
-    content="Mohammed Tabibi, portfolio, ingénieur informatique, backend, API REST, architecture logicielle, Angular, ASP.NET, Java, Python" />
-  <meta name="author" content="Mohammed Tabibi" />
-  <meta name="robots" content="index, follow" />
-
-  <!-- ─── Open Graph ─── -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Mohammed Tabibi — Portfolio" />
-  <meta property="og:description"
-    content="Élève Ingénieur passionné par le Backend, les APIs et l'architecture logicielle scalable." />
-  <meta property="og:url" content="https://mohammedtabibi.netlify.app" />
-  <meta property="og:image" content="assets/images/avatar.png" />
-
-  <!-- ─── Twitter Card ─── -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mohammed Tabibi — Portfolio" />
-  <meta name="twitter:description"
-    content="Élève Ingénieur passionné par le Backend, les APIs et l'architecture logicielle scalable." />
-
-  <title>Mohammed Tabibi — Portfolio</title>
-
-  <!-- ─── Favicon ─── -->
-  <link rel="icon" type="image/png" href="assets/images/avatar.png" />
-
-  <!-- ─── Google Fonts (preconnect for perf) ─── -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <!-- ─── Font Awesome ─── -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-
-  <!-- ─── Styles ─── -->
-  <link rel="stylesheet" href="assets/css/style.css" />
-
-  <!-- ─── Netlify Identity (optional) ─── -->
-  <!-- <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script> -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohammed Tabibi, développeur Full Stack</title>
+<meta name="description" content="Portfolio de Mohammed Tabibi, élève ingénieur en génie informatique et développeur Full Stack (Java, Spring Boot, ASP.NET Core, Angular). À la recherche d'un stage PFE à partir de février 2027.">
+<meta name="author" content="Mohammed Tabibi">
+<meta name="theme-color" content="#020202">
+<link rel="canonical" href="https://mohammed-tabibi.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohammed-tabibi.netlify.app/">
+<meta property="og:title" content="Mohammed Tabibi, développeur Full Stack">
+<meta property="og:description" content="Portfolio de Mohammed Tabibi, élève ingénieur en génie informatique et développeur Full Stack (Java, Spring Boot, ASP.NET Core, Angular). À la recherche d'un stage PFE à partir de février 2027.">
+<meta property="og:image" content="https://mohammed-tabibi.netlify.app/assets/images/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4l28 14-28 14L4 18z' fill='%2316DB65'/%3E%3Cpath d='M4 18l28 14v28L4 46z' fill='%23058C42'/%3E%3Cpath d='M60 18L32 32v28l28-14z' fill='%2304471C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=25">
 </head>
-
 <body>
-
-  <!-- ══════════════════════════════════════════
-       NAVBAR
-  ══════════════════════════════════════════ -->
-  <nav id="navbar" role="navigation" aria-label="Navigation principale">
-    <div class="container">
-      <div class="nav-inner">
-
-        <!-- Logo -->
-        <a href="#hero" class="nav-logo" aria-label="Mohammed Tabibi - Accueil">
-          Mohammed Tabibi
-        </a>
-
-        <!-- Desktop Links -->
-        <ul class="nav-links" role="list">
-          <li><a href="#about" data-i18n="nav.about">À propos</a></li>
-          <li><a href="#projects" data-i18n="nav.projects">Projets</a></li>
-          <li><a href="#skills" data-i18n="nav.skills">Compétences</a></li>
-          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-        </ul>
-
-        <!-- Actions -->
-        <div class="nav-actions">
-          <a href="assets/Mohammed_Tabibi_CV.pdf" download="Mohammed_Tabibi_CV.pdf" id="cv-download-btn"
-            class="btn btn-primary btn-ghost nav-btn-cv" aria-label="Télécharger le CV de Mohammed Tabibi">
-            <span data-i18n="nav.cv">📄 Télécharger CV</span>
-          </a>
-
-          <!-- Theme toggle -->
-          <button id="theme-toggle" class="icon-btn" aria-label="Basculer mode sombre/clair" title="Basculer le thème">
-            🌙
-          </button>
-
-          <!-- Lang toggle -->
-          <button id="lang-toggle" class="icon-btn" aria-label="Changer la langue" title="Switch language">
-            <span class="lang-badge">EN</span>
-          </button>
-
-          <!-- Hamburger -->
-          <button id="hamburger" class="hamburger" aria-label="Menu mobile" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Mobile Menu -->
-    <div id="mobile-menu" class="mobile-menu" role="menu">
-      <a href="#about" role="menuitem" data-i18n="nav.about">À propos</a>
-      <a href="#projects" role="menuitem" data-i18n="nav.projects">Projets</a>
-      <a href="#skills" role="menuitem" data-i18n="nav.skills">Compétences</a>
-      <a href="#contact" role="menuitem" data-i18n="nav.contact">Contact</a>
-      <div style="padding: 0.75rem 2rem;">
-        <a href="assets/Mohammed_Tabibi_CV.pdf" download="Mohammed_Tabibi_CV.pdf" class="btn btn-primary"
-          style="width:100%; justify-content:center;" data-i18n="nav.cv">
-          📄 Télécharger CV
-        </a>
-      </div>
-    </div>
+<a class="skip" href="#projets" data-en="Skip to projects">Aller aux projets</a>
+<header class="top">
+  <a class="brand" href="#accueil">Mohammed Tabibi</a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Navigation principale">
+    <a href="#projets" data-en="Projects">Projets</a>
+    <a href="#competences" data-en="Skills">Compétences</a>
+    <a href="#parcours" data-en="Background">Parcours</a>
+    <a href="#contact" data-en="Contact">Contact</a>
   </nav>
+  <button id="lang" type="button" aria-label="Switch to English">EN</button>
+</header>
 
+<main>
+<section class="hero" id="accueil">
+  <canvas id="back" aria-hidden="true"></canvas>
+  <img id="me" src="assets/images/mohammed-tabibi.webp" width="900" height="1200" alt="Portrait de Mohammed Tabibi" fetchpriority="high">
+  <canvas id="front" aria-hidden="true"></canvas>
+  <div class="intro">
+    <h1>Mohammed Tabibi</h1>
+    <p class="lead" data-en="Computer engineering student, Full Stack developer.">Élève ingénieur en génie informatique, développeur Full Stack.</p>
+    <p data-en="I build robust, useful systems, from the interface to the database. I am looking for a 4 to 6 month final-year internship starting in February 2027.">Je conçois des systèmes robustes et utiles, de l’interface à la base de données. Je cherche un stage PFE de 4 à 6 mois à partir de février 2027.</p>
+    <p class="actions"><a class="btn" href="#projets"><span data-en="See the projects">Voir les projets</span></a><a class="btn line" href="assets/cv/TABIBI_Mohammed_CV.pdf" download><span data-en="Download my CV (French)">Télécharger le CV</span></a></p>
+  </div>
+</section>
 
-  <!-- ══════════════════════════════════════════
-       HERO
-  ══════════════════════════════════════════ -->
-  <section id="hero" aria-label="Section principale">
-
-    <!-- Particle canvas -->
-    <canvas id="particles" aria-hidden="true"
-      style="position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0.5;"></canvas>
-
-    <!-- Background orbs -->
-    <div class="hero-bg" aria-hidden="true">
-      <div class="hero-orb hero-orb-1"></div>
-      <div class="hero-orb hero-orb-2"></div>
-      <div class="hero-orb hero-orb-3"></div>
-    </div>
-
-    <div class="container">
-      <div class="hero-inner">
-
-        <!-- Text Content -->
-        <div class="hero-content">
-          <div class="hero-badge">
-            <span class="dot" aria-hidden="true"></span>
-            <span data-i18n="hero.badge">🎓 Élève Ingénieur Informatique</span>
-          </div>
-
-          <h1 class="hero-title">
-            <span data-i18n="hero.title1">Building Digital Solutions</span><br />
-            <span class="highlight" data-i18n="hero.title2">with Technical Depth</span>
-          </h1>
-
-          <!-- Typed effect -->
-          <p class="hero-subtitle" style="margin-bottom:0.75rem; color: var(--clr-secondary); font-weight:600;">
-            <span id="typed-role" aria-live="polite"></span><span class="typed-cursor" aria-hidden="true">|</span>
-          </p>
-
-          <p class="hero-subtitle" data-i18n="hero.subtitle">
-            Passionné par le Backend, les APIs et l'architecture logicielle scalable. Transformons vos idées en
-            solutions durables.
-          </p>
-
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary" id="hero-cta-projects">
-              <span>→</span>
-              <span data-i18n="hero.cta1">Voir mes projets</span>
-            </a>
-            <a href="#contact" class="btn btn-outline" id="hero-cta-contact">
-              <span>✉</span>
-              <span data-i18n="hero.cta2">Me contacter</span>
-            </a>
-          </div>
-
-          <!-- Stats -->
-          <div class="hero-stats">
-            <div class="stat-item">
-              <span class="stat-number counter" data-target="2" data-suffix="+">2+</span>
-              <span class="stat-label" data-i18n="hero.stat1">Projets</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number counter" data-target="10" data-suffix="+">10+</span>
-              <span class="stat-label" data-i18n="hero.stat2">Technologies</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number" style="font-size:1.4rem;">✅</span>
-              <span class="stat-label" data-i18n="hero.stat3">Disponible</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Visual -->
-        <div class="hero-visual">
-          <div class="hero-avatar-container">
-            <div class="hero-avatar-ring" aria-hidden="true"></div>
-            <div class="hero-avatar-ring-inner" aria-hidden="true"></div>
-            <img src="assets/images/avatar.png" alt="Mohammed Tabibi — Portrait" class="hero-avatar-img" width="400"
-              height="400" loading="eager" />
-
-            <!-- Floating tech badges -->
-            <div class="tech-floating-badge badge-java" aria-hidden="true">
-              <span class="tb-icon">🌐</span> .NET
-            </div>
-            <div class="tech-floating-badge badge-api" aria-hidden="true">
-              <span class="tb-icon">🎵</span> Symfony
-            </div>
-            <div class="tech-floating-badge badge-arch" aria-hidden="true">
-              <span class="tb-icon">🛠️</span> DevOps
-            </div>
-          </div>
-        </div>
-
+<section class="projects" id="projets">
+  <div class="head">
+    <h2 data-en="Projects">Projets</h2>
+    <p><span data-en="Below each project, the path a piece of data takes through the system.">Sous chaque projet, le chemin suivi par une donnée dans le système.</span> <span class="key"><span data-en="Bright green marks my part.">En vert vif, ma partie.</span></span></p>
+  </div>
+    <article class="project" id="wilaya">
+      <img class="scene" src="assets/scenes/scene-passeports.svg" width="490" height="342" loading="lazy" alt="Illustration : une fiche passe sous un portique et ressort avec un QR code">
+      <div class="about">
+        <h3 data-en="Wilaya, passports">Wilaya, passeports</h3>
+        <p class="when" data-en="Internship, summer 2026">Stage, été 2026</p>
+        <p data-en="Web application that digitises passport declarations at the Wilaya of Oujda-Angad. Staff manage records, find them by national ID number and generate a PDF with a QR code.">Application web qui digitalise les déclarations de passeports à la Wilaya d'Oujda-Angad. Les agents gèrent les fiches, les retrouvent par CNIE et génèrent un PDF avec QR code.</p>
+        <p class="part"><b data-en="My part.">Ma partie.</b> <span data-en="Design and development, from the interface to the microservices.">Conception et développement, de l'interface aux microservices.</span></p>
+        
       </div>
-    </div>
-
-    <!-- Scroll hint -->
-    <div class="scroll-hint" aria-hidden="true">
-      <span>Scroll</span>
-      <span class="arrow">↓</span>
-    </div>
-
-  </section>
-
-
-  <!-- ══════════════════════════════════════════
-       ABOUT
-  ══════════════════════════════════════════ -->
-  <section id="about" aria-labelledby="about-heading">
-    <div class="container">
-
-      <h2 id="about-heading" class="section-title reveal">
-        <span data-i18n="about.title">À Propos</span>
-      </h2>
-      <div class="section-separator reveal"></div>
-      <p class="section-subtitle reveal" data-i18n="about.subtitle">Mon parcours &amp; ma vision</p>
-
-      <div class="about-grid">
-
-        <!-- Card -->
-        <div class="about-card reveal-left">
-          <img src="assets/images/avatar.png" alt="Mohammed Tabibi" class="about-avatar" width="120" height="120"
-            loading="lazy" />
-          <h3 class="about-name">Mohammed Tabibi</h3>
-          <p class="about-role" data-i18n="about.role">Élève Ingénieur en Informatique</p>
-
-          <ul class="about-info-list" role="list">
-            <li class="about-info-item">
-              <span class="icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
-              <a href="mailto:mohammedtabibi2002@gmail.com">mohammedtabibi2002@gmail.com</a>
-            </li>
-            <li class="about-info-item">
-              <span class="icon" aria-hidden="true"><i class="fa-brands fa-github"></i></span>
-              <a href="https://github.com/Mohammed-Tabibi" target="_blank" rel="noopener noreferrer">Mohammed-Tabibi</a>
-            </li>
-            <li class="about-info-item">
-              <span class="icon" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
-              <a href="https://www.linkedin.com/in/mohammed-tabibi-b2a6632a0" target="_blank"
-                rel="noopener noreferrer">LinkedIn</a>
-            </li>
-            <li class="about-info-item">
-              <span class="icon" aria-hidden="true"><i class="fa-solid fa-globe"></i></span>
-              <a href="https://solo.to/mohammedtabibi" target="_blank"
-                rel="noopener noreferrer">solo.to/mohammedtabibi</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Text -->
-        <div class="about-text reveal-right">
-          <p data-i18n="about.p1">
-            Je suis élève ingénieur en informatique, passionné par la conception et le développement de solutions
-            digitales de bout en bout, capables de répondre à des problématiques réelles.
-          </p>
-          <p data-i18n="about.p2">
-            Je développe mes compétences avec un intérêt particulier pour les systèmes backend, l'architecture
-            logicielle, les APIs et les applications web modernes.
-          </p>
-          <p data-i18n="about.p3">
-            Je m'intéresse à la qualité des systèmes : scalabilité, maintenabilité, performance et expérience
-            utilisateur.
-          </p>
-          <p data-i18n="about.p4">
-            Mon objectif est de transformer des idées en solutions concrètes et performantes.
-          </p>
-
-          <!-- Highlights Grid -->
-          <div class="about-highlights">
-            <div class="highlight-item delay-1">
-              <span class="highlight-icon" aria-hidden="true">⚙️</span>
-              <span class="highlight-label" data-i18n="about.h1.label">Backend</span>
-              <span class="highlight-desc" data-i18n="about.h1.desc">Java, Python, ASP.NET</span>
-            </div>
-            <div class="highlight-item delay-2">
-              <span class="highlight-icon" aria-hidden="true">🏗️</span>
-              <span class="highlight-label" data-i18n="about.h2.label">Architecture</span>
-              <span class="highlight-desc" data-i18n="about.h2.desc">APIs, SOLID, MVC</span>
-            </div>
-            <div class="highlight-item delay-3">
-              <span class="highlight-icon" aria-hidden="true">🖥️</span>
-              <span class="highlight-label" data-i18n="about.h3.label">Frontend</span>
-              <span class="highlight-desc" data-i18n="about.h3.desc">HTML/CSS/JS</span>
-            </div>
-            <div class="highlight-item delay-4">
-              <span class="highlight-icon" aria-hidden="true">🔄</span>
-              <span class="highlight-label" data-i18n="about.h4.label">Agile</span>
-              <span class="highlight-desc" data-i18n="about.h4.desc">Git, GitHub</span>
-            </div>
-          </div>
-        </div>
-
+      <ol class="flow"><li class=mine><b data-en="Record entered">Fiche saisie</b><small>React, TypeScript</small></li><li class=mine><b data-en="API gateway">Passerelle API</b><small>YARP</small></li><li class=mine><b data-en="Microservices">Microservices</b><small>ASP.NET Core 8, RabbitMQ, Docker</small></li><li class=mine><b data-en="Search by national ID">Recherche par CNIE</b><small>SQL Server</small></li><li class=mine><b data-en="PDF with QR code">PDF avec QR code</b><small data-en="Final document">Document final</small></li></ol>
+    </article>
+    <article class="project" id="rihlaty">
+      <img class="scene" src="assets/scenes/scene-rihlaty.svg" width="490" height="342" loading="lazy" alt="Illustration : un bus scolaire fait le tour d&#x27;une école entre trois points GPS">
+      <div class="about">
+        <h3 data-en="Rihlaty Ride">Rihlaty Ride</h3>
+        <p class="when" data-en="End-of-year project, 2025–2026">Projet de fin d’année, 2025–2026</p>
+        <p data-en="School transport platform built as microservices by a team: schools, parents and drivers, GPS bus tracking, routes optimised with OR-Tools, and online payment.">Plateforme de transport scolaire en microservices, développée en équipe : écoles, parents et chauffeurs, suivi GPS des bus, itinéraires optimisés avec OR-Tools et paiement en ligne.</p>
+        <p class="part"><b data-en="My part.">Ma partie.</b> <span data-en="The notification microservice: it consumes events asynchronously and sends the emails automatically.">Le microservice de notifications : il consomme les événements en asynchrone et envoie les emails automatiquement.</span></p>
+        
       </div>
-    </div>
-  </section>
-
-
-  <!-- ══════════════════════════════════════════
-       SKILLS
-  ══════════════════════════════════════════ -->
-  <section id="skills" aria-labelledby="skills-heading">
-    <div class="container">
-
-      <h2 id="skills-heading" class="section-title reveal">
-        <span data-i18n="skills.title">Compétences</span>
-      </h2>
-      <div class="section-separator reveal"></div>
-      <p class="section-subtitle reveal" data-i18n="skills.subtitle">Technologies &amp; outils maîtrisés</p>
-
-      <div class="skills-categories">
-
-        <!-- Humaines -->
-        <div class="skill-category reveal delay-1">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon" aria-hidden="true">🤝</div>
-            <h3 class="skill-cat-title" data-i18n="skills.cat.human">Compétences Humaines</h3>
-          </div>
-          <div class="skill-tags" role="list">
-            <span class="skill-tag" role="listitem">⏱️ Gestion du temps</span>
-            <span class="skill-tag" role="listitem">🛡️ Sens des responsabilités</span>
-            <span class="skill-tag" role="listitem">👥 Esprit d’équipe</span>
-          </div>
-        </div>
-
-        <!-- Bureautiques -->
-        <div class="skill-category reveal delay-2">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon" aria-hidden="true">📊</div>
-            <h3 class="skill-cat-title" data-i18n="skills.cat.office">Bureautique</h3>
-          </div>
-          <div class="skill-tags" role="list">
-            <span class="skill-tag" role="listitem">📝 Microsoft Word</span>
-            <span class="skill-tag" role="listitem">📉 Microsoft Excel</span>
-            <span class="skill-tag" role="listitem">🖥️ Microsoft PowerPoint</span>
-          </div>
-        </div>
-
-        <!-- Langages -->
-        <div class="skill-category reveal delay-3">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon" aria-hidden="true">💻</div>
-            <h3 class="skill-cat-title" data-i18n="skills.cat.lang">Langages</h3>
-          </div>
-          <div class="skill-tags" role="list">
-            <span class="skill-tag" role="listitem">C</span>
-            <span class="skill-tag" role="listitem">☕ Java</span>
-            <span class="skill-tag" role="listitem">C++</span>
-            <span class="skill-tag" role="listitem">⚡ JavaScript</span>
-            <span class="skill-tag" role="listitem">🐘 PHP</span>
-          </div>
-        </div>
-
-        <!-- Frameworks -->
-        <div class="skill-category reveal delay-4">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon" aria-hidden="true">⚙️</div>
-            <h3 class="skill-cat-title" data-i18n="skills.cat.fw">Frameworks / Technologies</h3>
-          </div>
-          <div class="skill-tags" role="list">
-            <span class="skill-tag" role="listitem">ASP.NET Core MVC</span>
-            <span class="skill-tag" role="listitem">ASP.NET Core Web API</span>
-            <span class="skill-tag" role="listitem">🎵 Symfony</span>
-          </div>
-        </div>
-
-        <!-- Architecture & Concepts -->
-        <div class="skill-category reveal delay-1">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon" aria-hidden="true">🏗️</div>
-            <h3 class="skill-cat-title" data-i18n="skills.cat.arch">Architecture &amp; Concepts</h3>
-          </div>
-          <div class="skill-tags" role="list">
-            <span class="skill-tag" role="listitem">MVC</span>
-            <span class="skill-tag" role="listitem">SOLID</span>
-          </div>
-        </div>
-
-        <!-- DB -->
-        <div class="skill-category reveal delay-2">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon" aria-hidden="true">🗄️</div>
-            <h3 class="skill-cat-title" data-i18n="skills.cat.db">Bases de données</h3>
-          </div>
-          <div class="skill-tags" role="list">
-            <span class="skill-tag" role="listitem">🐬 MySQL</span>
-            <span class="skill-tag" role="listitem">SQL Server</span>
-          </div>
-        </div>
-
-        <!-- Modélisation -->
-        <div class="skill-category reveal delay-3">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon" aria-hidden="true">📐</div>
-            <h3 class="skill-cat-title" data-i18n="skills.cat.model">Modélisation</h3>
-          </div>
-          <div class="skill-tags" role="list">
-            <span class="skill-tag" role="listitem">UML</span>
-            <span class="skill-tag" role="listitem">Merise</span>
-          </div>
-        </div>
-
-        <!-- DevOps & Outils -->
-        <div class="skill-category reveal delay-4">
-          <div class="skill-cat-header">
-            <div class="skill-cat-icon" aria-hidden="true">🛠️</div>
-            <h3 class="skill-cat-title" data-i18n="skills.cat.tools">DevOps &amp; Outils</h3>
-          </div>
-          <div class="skill-tags" role="list">
-            <span class="skill-tag" role="listitem">🐙 Git</span>
-            <span class="skill-tag" role="listitem">🌐 GitHub</span>
-            <span class="skill-tag" role="listitem">🦊 GitLab</span>
-            <span class="skill-tag" role="listitem">🪶 Maven</span>
-            <span class="skill-tag" role="listitem">✅ Junit</span>
-            <span class="skill-tag" role="listitem">🐳 Docker</span>
-          </div>
-        </div>
-
+      <ol class="flow"><li><b data-en="Trip, payment, incident">Trajet, paiement, incident</b><small>Angular</small></li><li><b data-en="Business services">Services métier</b><small>ASP.NET Core 8, Spring Boot, YARP</small></li><li class=mine><b data-en="Event queue">File d’événements</b><small>RabbitMQ</small></li><li class=mine><b data-en="Notifications">Notifications</b><small>ASP.NET Core 8, SQL Server</small></li><li class=mine><b data-en="Email sent">Email envoyé</b><small>MailKit</small></li></ol>
+    </article>
+    <article class="project" id="notes">
+      <img class="scene" src="assets/scenes/scene-notes.svg" width="490" height="342" loading="lazy" alt="Illustration : un cube d’IA survole une page de notes et en tire une fiche">
+      <div class="about">
+        <h3 data-en="Smart Notes AI">Smart Notes AI</h3>
+        <p class="when" data-en="Academic project, 2025–2026">Projet académique, 2025–2026</p>
+        <p data-en="AI-assisted note taking. The app summarises a text, extracts the key points and builds a quiz. JWT authentication, deployed to AWS by a team of three.">Prise de notes assistée par IA. L'application résume un texte, en extrait les points clés et crée un quiz. Authentification JWT, déploiement sur AWS en équipe de trois.</p>
+        <p class="part"><b data-en="My part.">Ma partie.</b> <span data-en="The data layer and backend services on AWS: RDS, S3 and Secrets Manager.">La couche données et les services backend sur AWS : RDS, S3 et Secrets Manager.</span></p>
+        
       </div>
-    </div>
-  </section>
-
-
-  <!-- ══════════════════════════════════════════
-       PROJECTS
-  ══════════════════════════════════════════ -->
-  <section id="projects" aria-labelledby="projects-heading">
-    <div class="container">
-
-      <h2 id="projects-heading" class="section-title reveal">
-        <span data-i18n="projects.title">Projets</span>
-      </h2>
-      <div class="section-separator reveal"></div>
-      <p class="section-subtitle reveal" data-i18n="projects.subtitle">Solutions développées avec passion</p>
-
-      <div class="projects-grid">
-
-        <!-- Project 1 -->
-        <article class="project-card reveal delay-1" aria-label="Projet 1">
-          <div class="project-thumb">
-            <div class="project-thumb-bg proj-bg-1" aria-hidden="true">
-              🚛
-            </div>
-            <span class="project-badge" data-i18n="proj1.badge">Web App</span>
-          </div>
-          <div class="project-content">
-            <p class="project-number" data-i18n="proj1.num">Projet 01</p>
-            <h3 class="project-title" data-i18n="proj1.title">
-              Système de Gestion de Transport de Marchandises
-            </h3>
-            <p class="project-desc" data-i18n="proj1.desc">
-              Application web complète de gestion logistique permettant le suivi en temps réel des livraisons et la
-              coordination de la chaîne d'approvisionnement.
-            </p>
-            <ul class="project-features" role="list">
-              <li class="project-feature" data-i18n="proj1.f1">Gestion logistique complète</li>
-              <li class="project-feature" data-i18n="proj1.f2">Suivi des livraisons en temps réel</li>
-              <li class="project-feature" data-i18n="proj1.f3">Interface d'administration intuitive</li>
-            </ul>
-            <div class="project-tech" role="list" aria-label="Technologies utilisées">
-              <span class="project-tech-tag" role="listitem">HTML</span>
-              <span class="project-tech-tag" role="listitem">CSS</span>
-              <span class="project-tech-tag" role="listitem">JavaScript</span>
-              <span class="project-tech-tag" role="listitem">PHP</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 2 -->
-        <article class="project-card reveal delay-2" aria-label="Projet 2">
-          <div class="project-thumb">
-            <div class="project-thumb-bg proj-bg-2" aria-hidden="true">
-              🚌
-            </div>
-            <span class="project-badge" data-i18n="proj2.badge">Full Stack</span>
-          </div>
-          <div class="project-content">
-            <p class="project-number" data-i18n="proj2.num">Projet 02</p>
-            <h3 class="project-title" data-i18n="proj2.title">
-              Système Intelligent de Transport Scolaire
-            </h3>
-            <p class="project-desc" data-i18n="proj2.desc">
-              Plateforme intelligente de suivi des transports scolaires avec architecture microservices scalable,
-              notifications en temps réel et APIs REST robustes.
-            </p>
-            <ul class="project-features" role="list">
-              <li class="project-feature" data-i18n="proj2.f1">Suivi en temps réel</li>
-              <li class="project-feature" data-i18n="proj2.f2">Architecture scalable</li>
-              <li class="project-feature" data-i18n="proj2.f3">APIs REST robustes</li>
-            </ul>
-            <div class="project-tech" role="list" aria-label="Technologies utilisées">
-              <span class="project-tech-tag" role="listitem">Angular</span>
-              <span class="project-tech-tag" role="listitem">ASP.NET Core</span>
-              <span class="project-tech-tag" role="listitem">APIs REST</span>
-            </div>
-          </div>
-        </article>
-
+      <ol class="flow"><li><b data-en="Note written">Note écrite</b><small>Angular, TypeScript</small></li><li class=mine><b data-en="JWT-secured API">API sécurisée par JWT</b><small>Spring Boot, Docker</small></li><li class=mine><b data-en="Data and files">Données et fichiers</b><small>PostgreSQL sur RDS, S3</small></li><li><b data-en="AI analysis">Analyse par IA</b><small>Gemini API</small></li><li><b data-en="Summary, key points, quiz">Résumé, points clés, quiz</b><small>Angular</small></li></ol>
+    </article>
+    <article class="project" id="transport">
+      <img class="scene" src="assets/scenes/scene-transport.svg" width="490" height="342" loading="lazy" alt="Illustration : un portique charge un conteneur sur un camion">
+      <div class="about">
+        <h3 data-en="International transport">Transport international</h3>
+        <p class="when" data-en="Capstone project, 2024–2025">Projet de synthèse, 2024–2025</p>
+        <p data-en="International freight management: requests, deliveries, trips, vehicles and payments brought together in one system.">Gestion du transport international de marchandises : demandes, livraisons, trajets, véhicules et paiements réunis dans un même système.</p>
+        <p class="part"><b data-en="My part.">Ma partie.</b> <span data-en="The driver application in Java: authentication, trip list, delivery confirmation.">L'espace chauffeur en Java : authentification, consultation des trajets, validation des livraisons.</span></p>
+        <button class="btn line" id="open-demo" type="button"><span data-en="Watch the video demo">Voir la démo vidéo</span></button>
       </div>
-    </div>
-  </section>
+      <ol class="flow"><li><b data-en="Customer request">Demande du client</b><small>HTML, CSS, JavaScript</small></li><li><b data-en="Management and payments">Gestion et paiements</b><small>PHP</small></li><li><b data-en="Shared database">Base partagée</b><small>MySQL</small></li><li class=mine><b data-en="Driver application">Espace chauffeur</b><small>Java 23, JDBC</small></li><li class=mine><b data-en="Delivery confirmed">Livraison validée</b><small>Java 23</small></li></ol>
+    </article>
+  <div class="others">
+    <h3 data-en="Other repositories">Autres dépôts</h3>
+    <ul><li><a href="https://github.com/Mohammed-Tabibi/projet_symfony_e-commerce">projet_symfony_e-commerce</a> <span data-en="Online shop built with Symfony">Boutique en ligne avec Symfony</span></li><li><a href="https://github.com/Mohammed-Tabibi/hogwarts-academy">hogwarts-academy</a> <span data-en="TypeScript project">Projet TypeScript</span></li><li><a href="https://github.com/Pedroxsbai/maskani">maskani</a> <span data-en="Team contribution: foundations and authentication">Contribution en équipe : fondations et authentification</span></li></ul>
+  </div>
+</section>
 
+<section class="skills" id="competences">
+  <div class="head">
+    <h2 data-en="Skills">Compétences</h2>
+    <p data-en="Pick a project to light up the technologies it uses.">Choisissez un projet pour allumer les technologies qu’il utilise.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filtrer par projet"><button type="button" aria-pressed="true" data-f=""><span data-en="All">Tout</span></button><button type="button" aria-pressed="false" data-f="wilaya"><span data-en="Wilaya, passports">Wilaya, passeports</span></button><button type="button" aria-pressed="false" data-f="rihlaty"><span data-en="Rihlaty Ride">Rihlaty Ride</span></button><button type="button" aria-pressed="false" data-f="notes"><span data-en="Smart Notes AI">Smart Notes AI</span></button><button type="button" aria-pressed="false" data-f="transport"><span data-en="International transport">Transport international</span></button></div>
+  <div class="racks"><div class="rack"><ul><li data-p="rihlaty notes transport"><span>Java</span><i></i></li><li data-p="wilaya rihlaty"><span>C#</span><i></i></li><li data-p="wilaya rihlaty notes"><span>TypeScript</span><i></i></li><li data-p="transport"><span>JavaScript</span><i></i></li><li data-p="transport"><span>PHP</span><i></i></li></ul><h3 data-en="Languages">Langages</h3></div><div class="rack"><ul><li data-p="rihlaty notes"><span>Angular</span><i></i></li><li data-p="wilaya"><span>React</span><i></i></li><li data-p=""><span>React Native</span><i></i></li></ul><h3 data-en="Frontend">Frontend</h3></div><div class="rack"><ul><li data-p="wilaya rihlaty"><span>ASP.NET Core</span><i></i></li><li data-p="rihlaty notes"><span>Spring Boot</span><i></i></li><li data-p="transport"><span>JDBC</span><i></i></li><li data-p="notes"><span>Gemini API</span><i></i></li></ul><h3 data-en="Backend">Backend</h3></div><div class="rack"><ul><li data-p="wilaya rihlaty"><span>SQL Server</span><i></i></li><li data-p="notes"><span>PostgreSQL</span><i></i></li><li data-p="transport"><span>MySQL</span><i></i></li></ul><h3 data-en="Data">Données</h3></div><div class="rack"><ul><li data-p="wilaya rihlaty"><span>RabbitMQ</span><i></i></li><li data-p="wilaya rihlaty"><span>YARP</span><i></i></li></ul><h3 data-en="Messaging">Échanges</h3></div><div class="rack"><ul><li data-p="wilaya rihlaty notes"><span>Docker</span><i></i></li><li data-p="notes"><span>AWS</span><i></i></li><li data-p=""><span>Git</span><i></i></li><li data-p=""><span>GitHub, GitLab</span><i></i></li><li data-p=""><span>Maven</span><i></i></li></ul><h3 data-en="DevOps">DevOps</h3></div></div>
+  <dl>
+    <div><dt data-en="Architecture">Architecture</dt><dd>MVC, SOLID, Web API, Singleton, microservices</dd></div>
+    <div><dt data-en="Modelling">Modélisation</dt><dd>UML, Merise</dd></div>
+    <div><dt data-en="Languages">Langues</dt><dd data-en="Arabic and French (read, written, spoken), English (intermediate)">Arabe et français (lu, écrit, parlé), anglais (intermédiaire)</dd></div>
+  </dl>
+</section>
 
-  <!-- ══════════════════════════════════════════
-       CONTACT
-  ══════════════════════════════════════════ -->
-  <section id="contact" aria-labelledby="contact-heading">
-    <div class="container">
+<section class="path" id="parcours">
+  <div class="head"><h2 data-en="Background">Parcours</h2></div>
+  <ol class="steps"><li><svg viewBox="0 0 200 142" aria-hidden="true"><path d="M100 2L198 51L100 100L2 51Z" fill="#1C4430"/><path d="M2 51L100 100V140L2 91Z" fill="#0D2818"/><path d="M198 51L100 100V140L198 91Z" fill="#0A1B12"/></svg><div><p class="when" data-en="2020–2021">2020–2021</p><h3 data-en="Baccalaureate">Baccalauréat</h3><p data-en="Physical Sciences, Lycée Oued Eddahab">Sciences Physiques, Lycée Oued Eddahab</p></div></li><li><svg viewBox="0 0 200 180" aria-hidden="true"><path d="M100 2L198 51L100 100L2 51Z" fill="#1C4430"/><path d="M2 51L100 100V178L2 129Z" fill="#0D2818"/><path d="M198 51L100 100V178L198 129Z" fill="#0A1B12"/></svg><div><p class="when" data-en="2021–2022">2021–2022</p><h3 data-en="University">Université</h3><p data-en="First year, Faculty of Sciences, UMP Oujda">Première année, Faculté des Sciences, UMP Oujda</p></div></li><li><svg viewBox="0 0 200 218" aria-hidden="true"><path d="M100 2L198 51L100 100L2 51Z" fill="#0A5F2A"/><path d="M2 51L100 100V216L2 167Z" fill="#04471C"/><path d="M198 51L100 100V216L198 167Z" fill="#04330F"/></svg><div><p class="when" data-en="2022–2024">2022–2024</p><h3 data-en="Preparatory cycle">Cycle préparatoire</h3><p data-en="EHEIM, Oujda">EHEIM, Oujda</p></div></li><li><svg viewBox="0 0 200 256" aria-hidden="true"><path d="M100 2L198 51L100 100L2 51Z" fill="#16DB65"/><path d="M2 51L100 100V254L2 205Z" fill="#058C42"/><path d="M198 51L100 100V254L198 205Z" fill="#04471C"/></svg><div><p class="when" data-en="2024–2027">2024–2027</p><h3 data-en="Engineering degree">Cycle ingénieur</h3><p data-en="Computer engineering, software development track, EHEIM">Génie informatique, option développement, EHEIM</p></div></li><li><svg viewBox="0 0 200 294" aria-hidden="true"><path d="M100 2L198 51L100 100L2 51Z" fill="#058C42"/><path d="M2 51L100 100V292L2 243Z" fill="#04471C"/><path d="M198 51L100 100V292L198 243Z" fill="#04330F"/></svg><div><p class="when" data-en="Summer 2026">Été 2026</p><h3 data-en="Full Stack internship">Stage Full Stack</h3><p data-en="Wilaya of Oujda-Angad">Wilaya d'Oujda-Angad</p></div></li><li class=next><svg viewBox="0 0 200 332" aria-hidden="true"><path d="M100 2L198 51L100 100L2 51Z" class="ghost"/><path d="M2 51L100 100V330L2 281Z" class="ghost"/><path d="M198 51L100 100V330L198 281Z" class="ghost"/></svg><div><p class="when" data-en="February 2027">Février 2027</p><h3 data-en="Final-year internship">Stage PFE</h3><p data-en="4 to 6 months, on your team?">4 à 6 mois, dans votre équipe ?</p></div></li></ol>
+</section>
 
-      <h2 id="contact-heading" class="section-title reveal">
-        <span data-i18n="contact.title">Contact</span>
-      </h2>
-      <div class="section-separator reveal"></div>
-      <p class="section-subtitle reveal" data-i18n="contact.subtitle">Travaillons ensemble</p>
+<section class="contact" id="contact">
+  <div class="head">
+    <h2 data-en="Room on your team in February 2027?">Une place dans votre équipe en février 2027 ?</h2>
+    <p data-en="Write to me about an internship, a project or a technical question.">Écrivez-moi pour un stage PFE, un projet ou une question technique.</p>
+  </div>
+  <a class="mail" href="mailto:mohammedtabibi2002@gmail.com">mohammedtabibi2002<wbr>@gmail.com</a>
+  <p class="actions"><button class="btn" id="copy" type="button"><span data-en="Copy address">Copier l’adresse</span></button><a class="btn line" href="https://www.linkedin.com/in/mohammed-tabibi-b2a6632a0">LinkedIn</a><a class="btn line" href="https://github.com/Mohammed-Tabibi">GitHub</a><a class="btn line" href="assets/cv/TABIBI_Mohammed_CV.pdf" download><span data-en="CV as PDF (French)">CV en PDF</span></a></p>
+  <canvas id="end" aria-hidden="true"></canvas>
+</section>
+</main>
 
-      <div class="contact-grid">
-
-        <!-- Info -->
-        <div class="contact-info reveal-left">
-          <h3 data-i18n="contact.h3">Restons en contact</h3>
-          <p data-i18n="contact.p">
-            Disponible pour des opportunités de stage, des collaborations ou simplement pour échanger sur la tech.
-            N'hésitez pas à me contacter !
-          </p>
-
-          <div class="contact-links">
-
-            <a href="mailto:mohammedtabibi2002@gmail.com" class="contact-link" id="contact-email-link"
-              aria-label="Envoyer un email à Mohammed Tabibi">
-              <div class="contact-link-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></div>
-              <div class="contact-link-info">
-                <div class="contact-link-label">Email</div>
-                <div class="contact-link-value">mohammedtabibi2002@gmail.com</div>
-              </div>
-              <span class="contact-link-arrow" aria-hidden="true">→</span>
-            </a>
-
-            <a href="https://github.com/Mohammed-Tabibi" target="_blank" rel="noopener noreferrer" class="contact-link"
-              id="contact-github-link" aria-label="Profil GitHub de Mohammed Tabibi">
-              <div class="contact-link-icon" aria-hidden="true"><i class="fa-brands fa-github"></i></div>
-              <div class="contact-link-info">
-                <div class="contact-link-label">GitHub</div>
-                <div class="contact-link-value">Mohammed-Tabibi</div>
-              </div>
-              <span class="contact-link-arrow" aria-hidden="true">→</span>
-            </a>
-
-            <a href="https://www.linkedin.com/in/mohammed-tabibi-b2a6632a0" target="_blank" rel="noopener noreferrer"
-              class="contact-link" id="contact-linkedin-link" aria-label="Profil LinkedIn de Mohammed Tabibi">
-              <div class="contact-link-icon" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></div>
-              <div class="contact-link-info">
-                <div class="contact-link-label">LinkedIn</div>
-                <div class="contact-link-value">mohammed-tabibi</div>
-              </div>
-              <span class="contact-link-arrow" aria-hidden="true">→</span>
-            </a>
-
-            <a href="https://solo.to/mohammedtabibi" target="_blank" rel="noopener noreferrer" class="contact-link"
-              id="contact-solo-link" aria-label="Lien Solo.to de Mohammed Tabibi">
-              <div class="contact-link-icon" aria-hidden="true"><i class="fa-solid fa-globe"></i></div>
-              <div class="contact-link-info">
-                <div class="contact-link-label">Solo.to</div>
-                <div class="contact-link-value">solo.to/mohammedtabibi</div>
-              </div>
-              <span class="contact-link-arrow" aria-hidden="true">→</span>
-            </a>
-
-          </div>
-        </div>
-
-        <!-- Form -->
-        <div class="contact-form-wrapper reveal-right">
-          <h3 class="form-title" data-i18n="contact.form.title">Envoyer un message</h3>
-
-          <form id="contact-form" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="form-name" class="form-label" data-i18n="contact.name">Votre nom</label>
-                <input type="text" id="form-name" name="name" class="form-input" placeholder="Mohammed Tabibi" required
-                  aria-required="true" />
-              </div>
-              <div class="form-group">
-                <label for="form-email" class="form-label" data-i18n="contact.email">Votre email</label>
-                <input type="email" id="form-email" name="email" class="form-input" placeholder="contact@example.com"
-                  required aria-required="true" />
-              </div>
-            </div>
-            <div class="form-group full-width">
-              <label for="form-message" class="form-label" data-i18n="contact.message">Votre message</label>
-              <textarea id="form-message" name="message" class="form-textarea"
-                placeholder="Bonjour Mohammed, je souhaitais vous contacter au sujet..." required
-                aria-required="true"></textarea>
-            </div>
-
-            <button type="submit" id="contact-submit-btn" class="btn btn-primary form-submit">
-              <span>✉</span>
-              <span data-i18n="contact.send">Envoyer le message</span>
-            </button>
-          </form>
-
-          <div class="form-success" role="status" aria-live="polite">
-            <p data-i18n="contact.success">
-              ✅ Message envoyé ! Je vous répondrai dès que possible.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ══════════════════════════════════════════
-       FOOTER
-  ══════════════════════════════════════════ -->
-  <footer>
-    <div class="container">
-      <div class="footer-inner">
-
-        <div class="footer-logo" aria-label="Mohammed Tabibi">Mohammed Tabibi</div>
-
-        <nav class="footer-nav" aria-label="Navigation bas de page">
-          <a href="#about" data-i18n="nav.about">À propos</a>
-          <a href="#projects" data-i18n="nav.projects">Projets</a>
-          <a href="#skills" data-i18n="nav.skills">Compétences</a>
-          <a href="#contact" data-i18n="nav.contact">Contact</a>
-        </nav>
-
-        <div class="footer-socials" role="list" aria-label="Réseaux sociaux">
-          <a href="https://github.com/Mohammed-Tabibi" target="_blank" rel="noopener noreferrer" class="social-btn"
-            role="listitem" aria-label="GitHub">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/mohammed-tabibi-b2a6632a0" target="_blank" rel="noopener noreferrer"
-            class="social-btn" role="listitem" aria-label="LinkedIn">
-            <i class="fa-brands fa-linkedin"></i>
-          </a>
-          <a href="https://solo.to/mohammedtabibi" target="_blank" rel="noopener noreferrer" class="social-btn"
-            role="listitem" aria-label="Solo.to">
-            <i class="fa-solid fa-globe"></i>
-          </a>
-          <a href="mailto:mohammedtabibi2002@gmail.com" class="social-btn" role="listitem" aria-label="Email">
-            <i class="fa-solid fa-envelope"></i>
-          </a>
-        </div>
-
-        <div class="footer-divider" role="separator"></div>
-
-        <p class="footer-copy">
-          © 2026 <strong>Mohammed Tabibi</strong>
-        </p>
-
-      </div>
-    </div>
-  </footer>
-
-
-  <!-- ─── Typed cursor blink ─── -->
-  <style>
-    .typed-cursor {
-      display: inline-block;
-      animation: blink 1s step-end infinite;
-      color: var(--clr-secondary);
-      font-weight: 300;
-    }
-
-    @keyframes blink {
-
-      0%,
-      100% {
-        opacity: 1;
-      }
-
-      50% {
-        opacity: 0;
-      }
-    }
-  </style>
-
-  <!-- ─── Scripts ─── -->
-  <script src="assets/js/main.js"></script>
-
+<dialog id="demo" aria-label="Démo vidéo, Transport international">
+  <video src="assets/images/not.mp4" controls muted playsinline preload="none"></video>
+  <button class="btn" type="button" id="close-demo"><span data-en="Close">Fermer</span></button>
+</dialog>
+<script src="assets/js/main.js?v=25"></script>
 </body>
-
 </html>

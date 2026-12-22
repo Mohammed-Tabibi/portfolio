@@ -1,45 +1,20 @@
-# Mohammed Tabibi — Portfolio
+# Portfolio de Mohammed Tabibi
 
-> Portfolio professionnel développé en HTML/CSS/JS pur · Déployé sur Netlify
+Site statique en HTML, CSS et JavaScript, sans dépendance, déployé sur Netlify.
+En ligne : https://mohammed-tabibi.netlify.app/
 
-## 🚀 Fonctionnalités
+## Structure
 
-- ✅ Design moderne dark/light mode
-- ✅ Traduction FR / EN
-- ✅ Animations et effets (scroll reveal, typed text, particules)
-- ✅ Navbar responsive avec menu mobile
-- ✅ SEO optimisé (meta, OG, Twitter Card)
-- ✅ Formulaire de contact
-- ✅ Téléchargement CV
-- ✅ Responsive mobile-first
+- `index.html` : tout le contenu. Le français est dans la page, l'anglais dans les attributs `data-en`.
+- `assets/css/style.css` : styles. Les couleurs sont en haut, dans `:root`.
+- `assets/js/main.js` : cubes animés, filtre des compétences, langue, démo vidéo.
+- `assets/scenes/` : illustrations animées des projets, reprises du profil GitHub.
+- `assets/cv/TABIBI_Mohammed_CV.pdf` : le CV téléchargeable. Remplacez ce fichier pour le mettre à jour.
 
-## 📁 Structure
+## Voir le site en local
 
-```
-mo_portfolio/
-├── index.html
-├── netlify.toml
-├── README.md
-└── assets/
-    ├── css/
-    │   └── style.css
-    ├── js/
-    │   └── main.js
-    └── images/
-        └── avatar.png
-```
+    python -m http.server 4173
 
-## 📄 CV
+Puis ouvrir http://localhost:4173
 
-Placez votre CV PDF ici : `assets/Mohammed_Tabibi_CV.pdf`
-
-## 🌐 Déploiement Netlify
-
-1. Créez un compte sur [netlify.com](https://netlify.com)
-2. Faites glisser le dossier `mo_portfolio` dans Netlify Drop
-   **OU** connectez votre repo GitHub pour un déploiement automatique
-
-## ✏️ Personnalisation
-
-- Couleurs dans `assets/css/style.css` (variables CSS `:root`)
-- Traductions dans `assets/js/main.js` (objet `translations`)
+Après une modification du CSS ou du JS, augmentez le numéro `?v=` dans `index.html` pour contourner le cache.
